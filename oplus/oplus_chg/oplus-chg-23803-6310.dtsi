@@ -1,0 +1,9 @@
+// Override dual-cell 6310 mAh battery capacity (3155 mAh * 2) while keeping stock voltage/thermal curves
+&oplus_virtual_gauge {
+	oplus,batt_capacity_mah = <6310>;
+};
+
+&oplus_monitor {
+	track,nominal_qmax1 = <3155>;
+	track,nominal_fcc1 = <6310>;
+};

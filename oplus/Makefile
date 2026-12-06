@@ -18,9 +18,15 @@ OPLUS_PINEAPPLE_BOARDS += \
                           caihong-23926-pineapple-overlay-T0.dtbo\
                           caihong-23976-pineapple-overlay-T0.dtbo
 else ifeq ($(CONFIG_AUDI_DTB),y)
+ifeq ($(CONFIG_AUDI_BATT_6310),y)
+OPLUS_PINEAPPLE_BOARDS += \
+                          audi-23803-6310-cliffs-overlay.dtbo\
+                          audi-23865-6310-cliffs-overlay.dtbo
+else
 OPLUS_PINEAPPLE_BOARDS += \
                           audi-23803-cliffs-overlay.dtbo\
                           audi-23865-cliffs-overlay.dtbo
+endif
 else ifeq ($(CONFIG_AVALON_DTB),y)
 OPLUS_PINEAPPLE_BOARDS += \
                           avalon-24211-cliffs-overlay.dtbo
